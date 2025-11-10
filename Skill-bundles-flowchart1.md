@@ -23,13 +23,13 @@ flowchart TD
     G -->|Creating a new set| I[[Workflow B: Create New Premade Set]]
 
     C --> J{Are you adding a new module?}
-    J -->|Yes| K[[Workflow C: Add New Module (Add skill prompt only)]]
+    J -->|Yes| K[[Workflow C: Add New Module<br/>Add skill prompt only]]
 
     C --> L{Are you adding a new pathway?}
     L -->|Yes| M[[Workflow D: Add New Pathway]]
 
     C --> N{Are you adding lessons or tutorials?}
-    N -->|Yes| O[No Skill Bundles action needed<br/>(Do not add to bundles)]
+    N -->|Yes| O[No Skill Bundles action needed<br/>Do not add to bundles]
 
     %% Updating Standards / Tests branch
     D --> P{Which situation applies?}
